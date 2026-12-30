@@ -31,6 +31,11 @@ export function AppShell({ children }: { children: ReactNode }) {
     };
   }, [open]);
 
+  // The landing page owns its own layout (no sidebar, no mobile header).
+  if (pathname === "/") {
+    return <>{children}</>;
+  }
+
   return (
     <div className="min-h-screen bg-paper">
       <Sidebar />
