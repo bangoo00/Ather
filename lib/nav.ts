@@ -15,7 +15,7 @@ export interface NavItem {
 }
 
 export const NAV_ITEMS: NavItem[] = [
-  { href: "/today", label: "اليوم", icon: Sun },
+  { href: "/dashboard", label: "اليوم", icon: Sun },
   { href: "/prayers", label: "الصلوات والسنن", icon: MoonStar },
   { href: "/habits", label: "العادات", icon: ListChecks },
   { href: "/sleep", label: "النوم", icon: Moon },
